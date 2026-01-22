@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>formulaire</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+ <nav>
+     <header class="titre">BIENVENUE SUR SITE DRIC_X7 ARCHIMOD</header>
+     <ul>
+         <li><a href="index.html">A propos</a></li>
+         <li><a href="index.html">Compétence</a></li>
+         <li><a href="index.html">Contact</a></li>
+         <li><a href="tableau.html">Tableau</a></li>
+         <li><a href="formulaire.html">Inscription</a></li>
+     </ul>
+    </nav>
+<body>
+        <p>
+            <label for="nom">Nom complet :</label>
+            <input type="text" name="nom" id="nom" required>
+        </p>
+        <p>
+            <label for="email">Adress e-mail :</label>
+            <input type="email" name="email" id="email" required>
+        </p>
+         <p>
+            <label for="pass">Mot de passe :</label>
+            <input type="password" name="pass" id="pass">
+        </p>
+         <p>
+            <label for="amelioffrer">Comment pensez-vous que je pourrais améliorer mon site ?</label><br>
+            <textarea name="amelioffrer" id="amelioffrer"></textarea>
+        </p>
+        <p>
+            <label for="pays">Quel est votre marque de voitures préférée ?<label>
+            <br />
+            <select name="pays" id="pays">
+            <option value="france">TOYOTA</option>
+            <option value="espagne">HONDA</option>
+            <option value="italie">MERCEDES</option>
+            <option value="royaume-uni">JETOUR</option>
+            <option value="canada">CADILLAC</option>
+            <option value="etats-unis">SUZIKI</option>
+            <option value="chine">ISUZU</option>
+            <option value="japon">BMW</option>
+            </select>
+        </p>
+        <p>
+            Cochez votre groupe sanguin:<br>
+            <input type="radio" name="sanguin" value="groupe" id="groupe">
+            <label for="A+">A+</label><br>
+            <input type="radio" name="sanguin" value="groupe" id="groupe">
+            <label for="A-">A-</label><br>
+            <input type="radio" name="sanguin" value="groupe" id="groupe">
+            <label for="O+">O+</label><br>
+            <input type="radio" name="sanguin" value="groupe" id="groupe">
+            <label for="plus40">Aucun des trois</label>
+        </p>
+         <p>
+            <input type="submit" value="Envoyer">
+        </p>
